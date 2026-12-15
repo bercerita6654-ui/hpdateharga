@@ -201,7 +201,7 @@ export default function ShopeePromoAnalyzerTab({
   // Batas Margin Minimal Default 15%
   const [marginThreshold, setMarginThreshold] = useState<number>(15);
   // Acuan Modal HPP dari database produk
-  const [hppReference, setHppReference] = useState<'hpp' | 'eceran' | 'grosir' | 'partai'>('hpp');
+  const [hppReference, setHppReference] = useState<'hpp' | 'eceran' | 'grosir' | 'partai'>('eceran');
 
   // Pengaturan Baris Data Dimulai (Default: Baris ke-4 sesuai instruksi user)
   const [startDataRowNumber, setStartDataRowNumber] = useState<number>(4);
